@@ -1,0 +1,48 @@
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.exe
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.deps.json
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.runtimeconfig.json
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.dll
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.pdb
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.Form1.resources
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.csproj.GenerateResource.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.AssemblyInfoInputs.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.AssemblyInfo.cs
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.dll
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\refint\PrimWinForms.dll
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.pdb
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.genruntimeconfig.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\ref\PrimWinForms.dll
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.exe
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.deps.json
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.runtimeconfig.json
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.dll
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.pdb
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.Form1.resources
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.csproj.GenerateResource.cache
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.AssemblyInfoInputs.cache
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.AssemblyInfo.cs
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.dll
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\refint\PrimWinForms.dll
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.pdb
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.genruntimeconfig.cache
+C:\Users\Rafae\Downloads\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\ref\PrimWinForms.dll
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.exe
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.deps.json
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.runtimeconfig.json
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.dll
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\bin\Debug\net8.0-windows\PrimWinForms.pdb
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.Form1.resources
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.csproj.GenerateResource.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.AssemblyInfoInputs.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.AssemblyInfo.cs
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.dll
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\refint\PrimWinForms.dll
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.pdb
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\PrimWinForms.genruntimeconfig.cache
+C:\Users\Rafae\OneDrive\Escritorio\Trabajo Final\PrimWinForms\PrimWinForms\PrimWinForms\obj\Debug\net8.0-windows\ref\PrimWinForms.dll
